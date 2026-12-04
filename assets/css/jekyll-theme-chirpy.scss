@@ -1,0 +1,43 @@
+---
+---
+
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+:root {
+  --accent: #2dd4bf; /* teal */
+}
+
+/* Links in main content */
+.content a,
+.content a:hover {
+  color: var(--accent);
+}
+
+/*Section headers */
+.content h2 {
+  border-left: 4px solid var(--accent);
+  padding-left: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+.content strong {
+  color: var(--accent);
+}
+
+.content ul li {
+  margin-bottom: 0.35rem;
+}
+
+#sidebar {
+  border-right: 2px solid var(--accent);
+}
+
+#sidebar #avatar img {
+  border: 3px solid var(--accent);
+}
+
+
