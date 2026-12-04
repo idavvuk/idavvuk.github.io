@@ -22,7 +22,7 @@ as they come.
 ## What you'll find here
 - **Writeups:** walkthroughs of security challenges and labs I've built
 - **Projects:** things I've made or broken while learning
-- **CV:** [download my CV](/assets/cv.pdf)
+- **CV:**
 
 ## Currently looking for
 Internships and student positions in cyber security, particularly in defensive
